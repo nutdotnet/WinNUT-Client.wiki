@@ -1,6 +1,7 @@
 ## Useful links
 * [Windows Forms documentation, on Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8)
 * [MVP-VM Design Model, Design Codes](http://aviadezra.blogspot.com/2009/08/mvp-mvvm-winforms-data-binding.html)
+* SoftwareEngineering: [_How to properly structure a project in winform?_](https://softwareengineering.stackexchange.com/questions/144423/how-to-properly-structure-a-project-in-winform)
 
 ## Translations
 * [Globalizing Windows Forms applications](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/advanced/globalizing-windows-forms?view=netframeworkdesktop-4.8)
