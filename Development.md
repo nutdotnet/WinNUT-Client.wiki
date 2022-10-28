@@ -12,8 +12,8 @@ The Assembly version is automatically incremented, as defined in SharedAssemblyI
 
 When releasing, make a Release build and check the version of the client after it's built. Edit the properties of the WinNUT-Setup project:
 
-    Update Version to the major.minor.build of the built client assembly
-    Let the Product and PackageCodes be regenerated
+* Update Version to the major.minor.build of the built client assembly
+* Let the Product and PackageCodes be regenerated
 
 Commit the Setup project changes (and any other uncommitted changes) in git, and tag the commit with the version in the format vmajor.minor.build. Push and merge forks as necessary. Build the Setup project (in Release mode), then upload that and an archive of the client build output to a new GitHub release.
 
