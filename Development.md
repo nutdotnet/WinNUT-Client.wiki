@@ -1,3 +1,26 @@
+## Code
+###Development Environment Setup
+
+This project is built for .NET Framework 4.7.2, which is supported up to [Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/compatibility). If you want to compile an installer, you will need the Microsoft Visual Studio Installer Projects extension installed.
+
+### Get the latest version of Visual Studio (Community, Free)
+The WinNUT project is currently built in Visual Studio 2022. You can download the [Community edition](https://visualstudio.microsoft.com/downloads/) for free.
+
+### Build & Release Procedure
+
+The Assembly version is automatically incremented, as defined in SharedAssemblyInfo.vb. The build number is automatically set as the number of days since January 1 2000, and the revision is the number of seconds since midnight divided by two. Major and minor versions are determined manually.
+
+When releasing, make a Release build and check the version of the client after it's built. Edit the properties of the WinNUT-Setup project:
+
+    Update Version to the major.minor.build of the built client assembly
+    Let the Product and PackageCodes be regenerated
+
+Commit the Setup project changes (and any other uncommitted changes) in git, and tag the commit with the version in the format vmajor.minor.build. Push and merge forks as necessary. Build the Setup project (in Release mode), then upload that and an archive of the client build output to a new GitHub release.
+
+### Recommended Extensions
+* [Stack Trace Explorer 2019](https://marketplace.visualstudio.com/items?itemName=SamirBoulema.StackTraceExplorer)
+    *View stack traces in Visual Studio from the pasted contents of a stack trace. **Free.***
+
 ## Useful links
 * [Windows Forms documentation, on Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8)
 * [MVP-VM Design Model, Design Codes](http://aviadezra.blogspot.com/2009/08/mvp-mvvm-winforms-data-binding.html)
