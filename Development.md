@@ -1,5 +1,5 @@
 ## Code
-###Development Environment Setup
+### Development Environment Setup
 
 This project is built for .NET Framework 4.7.2, which is supported up to [Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/compatibility). If you want to compile an installer, you will need the Microsoft Visual Studio Installer Projects extension installed.
 
