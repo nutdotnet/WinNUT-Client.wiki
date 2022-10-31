@@ -1,10 +1,10 @@
 ## Code
 ###Development Environment Setup
 
-This project is built for .NET Framework 4.7.2, which is supported up to [Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/compatibility). If you want to compile an installer, you will need the Microsoft Visual Studio Installer Projects extension installed.
+This project is built for .NET Framework 4.8, which is supported up to [Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/compatibility).
 
 ### Get the latest version of Visual Studio (Community, Free)
-The WinNUT project is currently built in Visual Studio 2022. You can download the [Community edition](https://visualstudio.microsoft.com/downloads/) for free.
+The WinNUT project is currently built in Visual Studio 2022. You can download the [Community edition](https://visualstudio.microsoft.com/downloads/) for free. Install recommended extensions as needed for your purposes.
 
 ### Build & Release Procedure
 
@@ -18,13 +18,10 @@ When releasing, make a Release build and check the version of the client after i
 Commit the Setup project changes (and any other uncommitted changes) in git, and tag the commit with the version in the format vmajor.minor.build. Push and merge forks as necessary. Build the Setup project (in Release mode), then upload that and an archive of the client build output to a new GitHub release.
 
 ### Recommended Extensions
-* [Stack Trace Explorer 2019](https://marketplace.visualstudio.com/items?itemName=SamirBoulema.StackTraceExplorer)
+* [Microsoft Visual Studio Installer Projects 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
+*Build MSI Installers. Not necessary unless you're creating a distribution/release.*
+* [Stack Trace Explorer 2019/2022](https://marketplace.visualstudio.com/items?itemName=SamirBoulema.StackTraceExplorer)
     *View stack traces in Visual Studio from the pasted contents of a stack trace. **Free.***
-
-## Useful links
-* [Windows Forms documentation, on Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8)
-* [MVP-VM Design Model, Design Codes](http://aviadezra.blogspot.com/2009/08/mvp-mvvm-winforms-data-binding.html)
-* SoftwareEngineering: [_How to properly structure a project in winform?_](https://softwareengineering.stackexchange.com/questions/144423/how-to-properly-structure-a-project-in-winform)
 
 ## Translations
 * [Globalizing Windows Forms applications](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/advanced/globalizing-windows-forms?view=netframeworkdesktop-4.8)
@@ -38,3 +35,8 @@ When a translation CSV is updated in the Translations/ folder, some manual work 
 1. Open the CSV file in an editor (Excel), and the related *.xlf file in the Multilingual toolkit.
 2. Copy and paste new/changed translations to their equivalent resource in the multilingual toolkit.
 3. Build the solution and make sure all resource files have been automatically updated.
+
+## Useful links
+* [Windows Forms documentation, on Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8)
+* [MVP-VM Design Model, Design Codes](http://aviadezra.blogspot.com/2009/08/mvp-mvvm-winforms-data-binding.html)
+* SoftwareEngineering: [_How to properly structure a project in winform?_](https://softwareengineering.stackexchange.com/questions/144423/how-to-properly-structure-a-project-in-winform)
