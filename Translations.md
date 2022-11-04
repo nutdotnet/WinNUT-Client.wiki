@@ -15,13 +15,13 @@ It's important that WinNUT is translated and available to the native languages o
 ## Get your copy of the repository
 _See also: [GitHub's fork a repo guide](https://docs.github.com/en/get-started/quickstart/fork-a-repo)_
 <p align="center">
-<img src="https://github.com/nutdotnet/nutdotnet.github.io/blob/xlate-content/content/translations/github-fork.png" alt="Click on the 'fork' button in the top-right of the repository.">
+<img src="https://github.com/nutdotnet/nutdotnet.github.io/raw/main/content/translations/github-fork.png" alt="Click on the 'fork' button in the top-right of the repository.">
 </p>
 
 Get started by clicking the **Fork** button at the top-right side of the repository. Preferably, give it a descriptive name for your intentions (such as **translation**-_language_code_), but this is not required.
 
 <p align="center">
-<img src="https://github.com/nutdotnet/nutdotnet.github.io/blob/xlate-content/content/translations/clone-desktop.png" alt="Download the repository to your computer.">
+<img src="https://github.com/nutdotnet/nutdotnet.github.io/raw/main/content/translations/clone-desktop.png" alt="Download the repository to your computer.">
 </p>
 
 Clone the repository to your computer using your preferred method. GitHub Desktop is recommended for getting started quickly.
@@ -29,20 +29,20 @@ Clone the repository to your computer using your preferred method. GitHub Deskto
 # Methods
 ## [NEW] Recommended: Microsoft Multilingual App Toolkit
 <p align="center">
-<img src="https://github.com/nutdotnet/nutdotnet.github.io/blob/xlate-content/content/translations/open-translation.png" alt="Open the translation file you want to edit.">
+<img src="https://github.com/nutdotnet/nutdotnet.github.io/raw/main/content/translations/open-translation.png" alt="Open the translation file you want to edit.">
 </p>
 
 With the Multilingual Toolkit downloaded and installed from the link above, open to where you saved your repository on your computer. Then navigate to `WinNUT_V2/WinNUT-Client/MultilingualResources/` and open the language file you want to edit. If it's not listed, you may generate a new language as outlined in the Toolkit manual, or open an issue and request that a new one be added.
 
 <p align="center">
-<img src="https://github.com/nutdotnet/nutdotnet.github.io/blob/xlate-content/content/translations/toolkit.png" alt="Open the translation file you want to edit.">
+<img src="https://github.com/nutdotnet/nutdotnet.github.io/raw/main/content/translations/toolkit.png" alt="Open the translation file you want to edit.">
 </p>
 
 Switch to the **Strings** view, and find the phrase you want to translate. Edit the translation field and change the state to Translated. Repeat this for however many phrases you want, then click Save. Note that you can else edit control positions and sizes to accommodate changes in layout due to translations as well.
 
 ## Finished editing
 <p align="center">
-<img src="https://github.com/nutdotnet/nutdotnet.github.io/blob/xlate-content/content/translations/commit.png" alt="Commit your changes and push them back to GitHub.">
+<img src="https://github.com/nutdotnet/nutdotnet.github.io/raw/main/content/translations/commit.png" alt="Commit your changes and push them back to GitHub.">
 </p>
 
 Write a brief message about what you changed (or summarize), then commit, and click Push to origin (currently Fetch).
