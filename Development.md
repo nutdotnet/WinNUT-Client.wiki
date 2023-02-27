@@ -37,7 +37,8 @@ When a translation CSV is updated in the Translations/ folder, some manual work 
 3. Build the solution and make sure all resource files have been automatically updated.
 
 ## Useful links
-* [Windows Forms documentation, on Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8)
-* [MVP-VM Design Model, Design Codes](http://aviadezra.blogspot.com/2009/08/mvp-mvvm-winforms-data-binding.html)
-* SoftwareEngineering: [_How to properly structure a project in winform?_](https://softwareengineering.stackexchange.com/questions/144423/how-to-properly-structure-a-project-in-winform)
-* [Walkthrough: Debug Custom Windows Forms Controls at Design Time](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/walkthrough-debugging-custom-windows-forms-controls-at-design-time?view=netframeworkdesktop-4.8)
+* **Microsoft Learn** [*Windows Forms documentation*](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8)
+* **Microsoft Learn** [*Win32 User Experience Design Guidelines*](https://learn.microsoft.com/en-us/windows/win32/uxguide/guidelines)
+* **Microsoft Learn** [*Walkthrough: Debug Custom Windows Forms Controls at Design Time*](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/walkthrough-debugging-custom-windows-forms-controls-at-design-time?view=netframeworkdesktop-4.8)
+* **BlogSpot, aviadezra** [*MVP-VM Design Model, Design Codes*](http://aviadezra.blogspot.com/2009/08/mvp-mvvm-winforms-data-binding.html)
+* **SoftwareEngineering** [*How to properly structure a project in winform?*](https://softwareengineering.stackexchange.com/questions/144423/how-to-properly-structure-a-project-in-winform)
