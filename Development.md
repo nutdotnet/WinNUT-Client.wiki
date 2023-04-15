@@ -42,3 +42,4 @@ When a translation CSV is updated in the Translations/ folder, some manual work 
 * **Microsoft Learn** [*Walkthrough: Debug Custom Windows Forms Controls at Design Time*](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/walkthrough-debugging-custom-windows-forms-controls-at-design-time?view=netframeworkdesktop-4.8)
 * **BlogSpot, aviadezra** [*MVP-VM Design Model, Design Codes*](http://aviadezra.blogspot.com/2009/08/mvp-mvvm-winforms-data-binding.html)
 * **SoftwareEngineering** [*How to properly structure a project in winform?*](https://softwareengineering.stackexchange.com/questions/144423/how-to-properly-structure-a-project-in-winform)
+* **BlogSpot, aviadezra** [*Twisting the MVC Triad - Model View Presenter (MVP) Design Pattern*](http://aviadezra.blogspot.com/2007/07/twisting-mvp-triad-say-hello-to-mvpc.html#_ednref3)
