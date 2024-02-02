@@ -31,7 +31,18 @@ When releasing, make a Release build and check the version of the client after i
 Commit the Setup project changes (and any other uncommitted changes) in git, and tag the commit with the version in the format **v***major.minor.build*. Push and merge forks as necessary. Build the Setup project (in Release mode), then upload that and an archive of the client build output to a new GitHub release.
 
 ## WinForms
-[Windows Forms](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8) is the toolkit from Microsoft for creating UI applications in Windows. There are many design patterns for Windows Forms, but the WinNUT project will try to standardize on a hybrid MVC/MVP pattern, and likely shift between passive views and supervising controllers as convenient. The goal will be to take advantage of the tools provided by Microsoft and limit use of third party libraries.
+[Windows Forms](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8) is the toolkit from Microsoft for creating UI applications in Windows. There are many design patterns for Windows Forms, but the WinNUT project will try to standardize on an MVC pattern, and likely shift between passive views and supervising controllers as convenient. The goal will be to take advantage of the tools provided by Microsoft.
+
+### Design goals
+* MVC design adherence
+* Modularization
+* Separate worker and GUI threads
+* Use DataBinding when possible
+
+### Thirdparty framework
+Consider using a thirdparty framework to help with Forms management and design.
+
+* [WindowsFormsMvc](https://github.com/averrunci/WindowsFormsMvc)
 
 ### References
 #### Windows Forms-specific
