@@ -1,5 +1,5 @@
 # Contribute
-It's important that WinNUT is translated and available to the native languages of anyone who uses it. If you're able to read and understand both English and other languages, it would be greatly appreciated if you could take the time to ensure that translations are present and accurate. Thank you for your interest in making WinNUT better.
+It's important that WinNUT is translated and available to the preferred languages of anyone who uses it. If you're able to translate from English to other languages, it would be greatly appreciated if you could take the time to ensure that translations are present and accurate. Thank you for your interest in making WinNUT better to everyone.
 
 # Getting started
 ## Install recommended software
@@ -38,7 +38,7 @@ With the Multilingual Toolkit downloaded and installed from the link above, open
 <img src="https://github.com/nutdotnet/nutdotnet.github.io/raw/main/content/translations/toolkit.png" alt="Open the translation file you want to edit.">
 </p>
 
-Switch to the **Strings** view, and find the phrase you want to translate. Edit the translation field and change the state to Translated. Repeat this for however many phrases you want, then click Save. Note that you can else edit control positions and sizes to accommodate changes in layout due to translations as well.
+Switch to the **Strings** view, and find the phrase you want to translate. Edit the translation field and change the state to `Translated`. Repeat this for however many phrases you want, then click Save. Note that you can also edit control positions and sizes to accommodate changes in layout due to translations as well.
 
 ## Finished editing
 <p align="center">
