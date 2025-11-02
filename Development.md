@@ -39,7 +39,7 @@ The Assembly version is automatically incremented, as defined in `SharedAssembly
 Manual releasing is done after desired branches have been merged into the current Dev branch.
 
 1. Make a build with the (Pre)Release configuration
-  a. Version information is no longer statically specified. Use `msbuild -restore -p:"Configuration=[configuration string];Version=[major.minor version].*" .\WinNUT_V2.sln` to build instead.
+  a. Version information is no longer statically specified. Use `msbuild -p:"Configuration=[configuration string];Version=[major.minor version].*" .\WinNUT_V2.sln` to build instead.
 2. Confirm the version of the client assembly
 3. Edit the properties of the `WinNUT-Setup` project:
     * Update `Version` to the *major.minor.build* of the built client assembly
