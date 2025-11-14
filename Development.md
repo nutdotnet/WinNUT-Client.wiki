@@ -7,6 +7,11 @@
 * [Globalizing Windows Forms applications](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/advanced/globalizing-windows-forms?view=netframeworkdesktop-4.8)
 * [Globalize and localize .NET applications](https://learn.microsoft.com/en-us/dotnet/core/extensions/globalization-and-localization)
 * [Walkthrough: Localizing Windows Forms](https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/y99d1cd3(v=vs.100))
+# Goals
+* MVC design adherence
+* Modularization
+* Separate worker and GUI threads
+* Use DataBinding when possible
 
 This program uses the [Multilingual App Toolkit 4.0](https://learn.microsoft.com/en-us/windows/apps/design/globalizing/use-mat) to provide translation support.
 # IDE Extensions
@@ -48,11 +53,6 @@ Manual releasing is done after desired branches have been merged into the curren
 # WinForms
 [Windows Forms](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8) is the toolkit from Microsoft for creating UI applications in Windows. There are many design patterns for Windows Forms, but the WinNUT project will try to standardize on an MVC pattern, and likely shift between passive views and supervising controllers as convenient. The goal will be to take advantage of the tools provided by Microsoft.
 
-# Design goals
-* MVC design adherence
-* Modularization
-* Separate worker and GUI threads
-* Use DataBinding when possible
 
 # References
 ## Windows Forms-specific
