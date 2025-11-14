@@ -1,12 +1,7 @@
-# New Developers
-Welcome to the WinNUT project, and thank you for your interest in contributing. The project is constantly evolving, and new procedures or standards may be introduced at any time. See below for the most current information.
-
-## Development Environment Setup
-
-This project is built for .NET Framework 4.8, which is supported up to [Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/compatibility).
-
-### Get the latest version of Visual Studio (Community, Free)
-The WinNUT project is currently built in Visual Studio 2022. You can download the [Community edition](https://visualstudio.microsoft.com/downloads/) for free. Install recommended extensions as needed for your purposes.
+- [Visual Basic.NET](https://learn.microsoft.com/en-us/dotnet/visual-basic/)
+- [.NET Framework](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview) [4.8](https://learn.microsoft.com/en-us/dotnet/framework/install/versions-and-dependencies#net-framework-48)
+- [Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/compatibility) is the preferred environment for development
+  - Download the [Community edition](https://visualstudio.microsoft.com/vs/older-downloads/#visual-studio-2022-and-other-products) for free. Install recommended extensions as needed for your purposes.
 
 ### Recommended Extensions
 * [Microsoft Visual Studio Installer Projects 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
