@@ -3,29 +3,24 @@
 - [Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/compatibility) is the preferred environment for development
   - Download the [Community edition](https://visualstudio.microsoft.com/vs/older-downloads/#visual-studio-2022-and-other-products) for free. Install recommended extensions as needed for your purposes.
 
-### Recommended Extensions
-* [Microsoft Visual Studio Installer Projects 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
-
-*Build MSI Installers. Not necessary unless you're creating a distribution/release.*
-* [Stack Trace Explorer 2019/2022](https://marketplace.visualstudio.com/items?itemName=SamirBoulema.StackTraceExplorer)
-    
-*View stack traces in Visual Studio from the pasted contents of a stack trace. **Free.***
-* [Focus](https://marketplace.visualstudio.com/items?itemName=vmatuzau.focus)
-
-*Save and load your open Visual Studio tabs. Useful for when you need to switch to another branch, and want to stash your progress in the current branch with notes on what you were doing at the time. **Free.***
-
 # Translations
 * [Globalizing Windows Forms applications](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/advanced/globalizing-windows-forms?view=netframeworkdesktop-4.8)
 * [Globalize and localize .NET applications](https://learn.microsoft.com/en-us/dotnet/core/extensions/globalization-and-localization)
 * [Walkthrough: Localizing Windows Forms](https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/y99d1cd3(v=vs.100))
 
 This program uses the [Multilingual App Toolkit 4.0](https://learn.microsoft.com/en-us/windows/apps/design/globalizing/use-mat) to provide translation support.
+# IDE Extensions
+- [Microsoft Visual Studio Installer Projects 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects) - *Build MSI Installers. Not necessary unless you're creating a distribution/release.*
+- [Multilingual Application Toolkit v.4.2.4](https://web.archive.org/web/20250914224729/https://marketplace.visualstudio.com/items?itemName=dts-publisher.mat2022) - *Useful extension for previewing translations in WinNUT. Not required for contributing translations. See [Translations](#translations).*
 
 ## Applying translations
 When a translation CSV is updated in the Translations/ folder, some manual work needs to be done in order to apply the translation to the program.
 1. Open the CSV file in an editor (Excel), and the related *.xlf file in the Multilingual toolkit.
 2. Copy and paste new/changed translations to their equivalent resource in the multilingual toolkit.
 3. Build the solution and make sure all resource files have been automatically updated.
+## Useful
+- [Stack Trace Explorer 2019/2022](https://marketplace.visualstudio.com/items?itemName=SamirBoulema.StackTraceExplorer) - *View stack traces in Visual Studio from the pasted contents of a stack trace.*
+- [Focus](https://marketplace.visualstudio.com/items?itemName=vmatuzau.focus) - *Save and load your open Visual Studio tabs. Useful for when you need to switch to another branch, and want to stash your progress in the current branch with notes on what you were doing at the time.*
 
 # Build & Release Procedure
 The Assembly version is automatically incremented, as defined in `SharedAssemblyInfo.vb`. The build number is automatically set as the number of days since January 1 2000, and the revision is the number of seconds since midnight divided by two. Major and minor versions are determined manually.
