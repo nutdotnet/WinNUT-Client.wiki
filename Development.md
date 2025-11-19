@@ -52,6 +52,8 @@ WinNUT uses the [Multilingual App Toolkit](https://web.archive.org/web/202505091
 ## UI
 [Windows Forms](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8) is the toolkit from Microsoft for creating UI applications in Windows. There are many design patterns for Windows Forms, but the WinNUT project will try to standardize on an MVC pattern, and likely shift between passive views and supervising controllers as convenient. The goal will be to take advantage of the tools provided by Microsoft.
 
+[WinNUT's mascot](https://github.com/nutdotnet/WinNUT-Client/blob/dev-2.3/WinNUT_V2/images/Jpg/ups.jpg) has a distinct gradient-based design. Combined with the use of Windows Forms, WinNUT will standardize on the Windows XP-era icons included in the [Visual Studio 2005 Icon pack](https://archive.org/details/vs-2005-image-library).
+
 ### Resources
 * **Microsoft Learn** [*Windows Forms documentation*](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/?view=netframeworkdesktop-4.8)
 * **Microsoft Learn** [*Windows Forms Data Binding*](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/windows-forms-data-binding?view=netframeworkdesktop-4.8)
